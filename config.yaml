@@ -1,0 +1,7 @@
+database:
+  host: "localhost"
+  port: 5433
+  name: "vuln_detector_db"
+  user: "postgres"
+  password: "postgres"
+  uri: "postgresql://postgres:postgres@localhost:5433/vuln_detector_db"
